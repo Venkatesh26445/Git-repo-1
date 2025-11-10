@@ -1,3 +1,4 @@
 # Git-repo-1
-this is my first git repository
-what is git aand github
+this is my first git repository.
+<br>
+what is git aand github.
